@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de Bandeira de Cartão</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>💳 Verificador de Bandeira</h1>
+    <p>Digite o número do cartão:</p>
+    <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19">
+    
+    <div id="result" class="result-card">
+        <div id="brand" class="brand-info">
+            <img id="brandLogo" alt="Logo da bandeira">
+            <span id="brandName"></span>
+        </div>
+        <div id="luhnStatus"></div>
+    </div>
+</div>
+
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
